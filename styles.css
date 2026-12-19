@@ -290,10 +290,42 @@ button {
 }
 
 .footer__social {
-    body {
-    background: var(--color-bg);
-    color: var(--color-text);
-    ...
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    font-size: 16px;
+}
+
+.footer__social a {
+    display: block;
+    padding: 4px;
+}
+
+.footer__legal a {
+    text-decoration: underline;
+}
+
+.footer__lang {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: var(--color-dark);
+    font-size: 14px;
+}
+
+.footer__lang span {
+    color: var(--color-muted);
+}
+
+/* ===== Íconos ===== */
+.header__search,
+.header__menu {
+    padding: 8px;
+    font-size: 18px;
+}
 
 .header,
 .portada,
@@ -371,3 +403,4 @@ button {
         gap: 28px;
         font-size: 15px;
     }
+}
