@@ -290,4 +290,8 @@ button {
 }
 
 .footer__social {
-    
+    body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    ...
+}
