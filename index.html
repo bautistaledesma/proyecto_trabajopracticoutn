@@ -4,30 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OpenAI para la investigación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-    <section class="hero">
-        <div class="hero__content">
-            <p class="hero__eyebrow">OpenAI para la investigación</p>
-            <h1 class="hero__title">Haz una investigación a nivel de experto con un solo mensaje</h1>
-            <p class="hero__text">
-                Reúne, analiza y sintetiza información más rápido con herramientas de IA
-                que generan informes estructurados y con citas en minutos, no en días.
-            </p>
-            <div class="hero__buttons">
-                <a href="#" class="btn btn--light">Probar ChatGPT Business ↗</a>
-                <a href="#" class="btn btn--dark">Comunícate con el Departamento de Ventas</a>
-            </div>
-        </div>
 
-        <img
-            class="hero__image"
-            src="https://images.ctfassets.net/kftzwdyauwt9/s3mCQrDENPWinYfGlecq2/73a01038aa0e5f1946a1858cde281b41/solution-research-hero.png?w=1920&q=90&fm=webp"
-            alt="Chat de ChatGPT resumiendo comentarios de clientes"
-        >
-    </section>
-</main>
+    <header class="header">
+        <a href="#" class="header__logo">
+            <!-- Acá va el SVG del logo de OpenAI que viene en la consigna -->
+            <span>Business</span>
+        </a>
+
+        <nav class="header__nav" aria-label="Principal">
+            <ul class="header__links">
+                <li><a href="#">¿Por qué OpenAI?</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Soluciones</a></li>
+                <li><a href="#">Recursos</a></li>
+                <li><a href="#">Clientes</a></li>
+                <li><a href="#">Precios</a></li>
+            </ul>
+        </nav>
+
+        <div class="header__actions">
+            <button class="header__search" aria-label="Buscar">🔍</button>
+            <button class="btn btn--dark">Prueba OpenAI</button>
+            <a href="#" class="btn btn--light">Hablar con un experto</a>
+            <button class="header__menu" aria-label="Abrir menú">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="portada">
+            <div class="portada__content">
+                <p class="portada__eyebrow">OpenAI para la investigación</p>
+                <h1 class="portada__title">Haz una investigación a nivel de experto con un solo mensaje</h1>
+                <p class="portada__text">
+                    Reúne, analiza y sintetiza información más rápido con herramientas de IA
+                    que generan informes estructurados y con citas en minutos, no en días.
+                </p>
+                <div class="portada__buttons">
+                    <a href="#" class="btn btn--light">Probar ChatGPT Business ↗</a>
+                    <a href="#" class="btn btn--dark">Comunícate con el Departamento de Ventas</a>
+                </div>
+            </div>
+
+            <img
+                class="portada__image"
+                src="https://images.ctfassets.net/kftzwdyauwt9/s3mCQrDENPWinYfGlecq2/73a01038aa0e5f1946a1858cde281b41/solution-research-hero.png?w=1920&q=90&fm=webp"
+                alt="Chat de ChatGPT resumiendo comentarios de clientes"
+            >
+        </section>
+
+        <section class="soluciones">
+            <h2 class="soluciones__title">Encuentra la solución adecuada</h2>
+            <p class="soluciones__subtitle">
+                Compara productos que respalden la investigación en todos los niveles,
+                desde la exploración rápida hasta la elaboración de informes detallados.
+            </p>
+
+            <div class="soluciones__cards">
+                <article class="card">
+                    <img
+                        class="card__image"
+                        src="https://images.ctfassets.net/kftzwdyauwt9/5HJ9mUD2O3cgaPHKvTL9hR/ee39a6cf5c3b4334507e695c921cabf8/solution-research-thumbnail-01.png?w=1920&q=90&fm=webp"
+                        alt="Vista de ChatGPT generando un informe de investigación"
+                    >
+                    <h3 class="card__title">ChatGPT</h3>
+                    <p class="card__tagline">Tu asistente de investigación en el chat.</p>
+                    <ul class="card__list">
+                        <li>Efectúa revisiones de literatura, resume artículos o sintetiza ideas de archivos PDF y datos cargados.</li>
+                        <li>Referencia las fuentes directamente y exporta notas estructuradas al instante.</li>
+                    </ul>
+                    <a href="#" class="btn btn--light">Probar ChatGPT Business ↗</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer__social">
+            <li><a href="#" aria-label="X">X</a></li>
+            <li><a href="#" aria-label="YouTube">YT</a></li>
+            <li><a href="#" aria-label="LinkedIn">in</a></li>
+            <li><a href="#" aria-label="GitHub">GH</a></li>
+            <li><a href="#" aria-label="Instagram">IG</a></li>
+            <li><a href="#" aria-label="TikTok">TT</a></li>
+            <li><a href="#" aria-label="Discord">DC</a></li>
+        </ul>
+
+        <p class="footer__legal">
+            OpenAI © 2015–2026 <a href="#">Gestionar cookies</a>
+        </p>
+
+        <button class="footer__lang">Español Latinoamérica</button>
+    </footer>
+
 </body>
 </html>
